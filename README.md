@@ -1,0 +1,3 @@
+﻿# Household-php
+
+Initial README.
